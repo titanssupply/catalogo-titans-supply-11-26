@@ -1,0 +1,9 @@
+# Dependências instaladas localmente por cada computador (não vão para o GitHub)
+.claude/skills/*/lib/
+__pycache__/
+*.pyc
+node_modules/
+# Arquivos de trabalho
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
